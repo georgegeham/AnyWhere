@@ -14,6 +14,20 @@ This is a React + TypeScript project using:
 ### 1. Clone the repository
 
 ```bash
-git clone
-cd <project-folder>
+git clone https://github.com/georgegeham/AnyWhere.git
+cd Backend
+npm install
+npm run dev
+cd ../Frontend
+npm install
+npm run dev
 ```
+
+### 2.Time Taken:
+
+-Backend : 1.5 hrs,
+-Frontend: 6hrs
+
+### 3.Video Link:
+
+-URL: https://drive.google.com/file/d/1b0j6RGXd5ergQ9FazqA2yKWQdmiY1GK6/view?usp=sharing
